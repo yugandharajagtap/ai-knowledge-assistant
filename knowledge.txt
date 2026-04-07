@@ -1,0 +1,40 @@
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. 
+These processes include learning (the acquisition of information and rules for using the information), reasoning (using rules to reach approximate or definite conclusions), and self-correction.
+
+There are two main types of AI:
+1. Narrow AI (Weak AI): Designed to perform a narrow task, such as facial recognition, voice assistants like Siri or Google Assistant, or recommendation systems on Netflix and Amazon.
+2. General AI (Strong AI): Hypothetical AI that can understand, learn, and apply intelligence across a wide range of tasks at a human level. This does not exist yet.
+
+Machine Learning (ML) is a subset of AI that enables systems to learn from data without being explicitly programmed. 
+Deep Learning is a further subset that uses multi-layered neural networks to learn from large amounts of data.
+
+Large Language Models (LLMs) like GPT, Claude, and Grok are trained on massive text datasets. They can generate human-like text, answer questions, write code, and translate languages.
+
+Retrieval-Augmented Generation (RAG) is a technique that improves the quality of responses from LLMs. 
+Instead of relying only on the knowledge stored inside the model during training, RAG retrieves relevant information from an external knowledge base (documents, databases, etc.) and provides it as context to the LLM when generating an answer. 
+This helps reduce hallucinations and provides more accurate, up-to-date information.
+
+Key components of a RAG system:
+- Document Loader: Loads text, PDF, or other files.
+- Text Splitter: Breaks large documents into smaller chunks.
+- Embeddings: Converts text chunks into numerical vectors using models like OpenAI's text-embedding-ada-002.
+- Vector Store: Stores the embeddings (Pinecone, FAISS, Chroma, etc.).
+- Retriever: Finds the most relevant chunks for a user question.
+- Generator: Uses the retrieved context + user question to generate the final answer via LLM.
+
+Advantages of RAG:
+- More factual and grounded answers
+- Easy to update knowledge without retraining the model
+- Better transparency (you can show the source documents)
+- Cost-effective compared to fine-tuning
+
+Challenges:
+- Quality of retrieved documents heavily affects the answer
+- Chunk size and overlap need careful tuning
+- Embedding model choice impacts retrieval accuracy
+
+This document can be used to test questions like:
+- What is RAG?
+- Explain the difference between Narrow AI and General AI.
+- What are the main components of a RAG pipeline?
+- Why is RAG useful for building AI assistants?

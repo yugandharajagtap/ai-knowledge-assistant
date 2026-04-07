@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+langchain
+openai
+pinecone-client
+tiktoken
+streamlit
+requests
+langchain-community
+langchain-text-splitters
+python-multipart
+langchain-mistralai
+langchain-huggingface
+faiss-cpu
